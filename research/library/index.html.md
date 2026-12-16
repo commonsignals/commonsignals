@@ -86,15 +86,17 @@ Sorts the UK public into six mindsets by how they think and feel about AI, and t
 
 [Report](https://doi.org/10.5281/zenodo.20562396) · [Link to this entry](https://commonsignals.org/research/library/#diffusion-uk-ai-compass-2026)
 
-### [AI Public Opinion Tracker wave 4](https://sc.edu/study/colleges_schools/cic/docs/pdfs/wave4_ai_public_opinion_tracker.pdf)
+### [AI Global Public Opinion Tracker wave 6](https://sc.edu/study/colleges_schools/cic/initiatives/ai/ai_index/)
 
-University of South Carolina College of Information and Communications · 2026 · US adults · fieldwork Winter 2025 to 2026
+University of South Carolina College of Information and Communications, with SNSPA and NewsVibe Tech · 2026 · n=1,003 US adults, plus 3,251 adults in Romania, Mexico and South Africa · fieldwork 6 to 17 Nov 2026
 
-tracker · US · tracker
+tracker · Multi-country · tracker
 
-Fourth wave of a repeated US tracker on public attitudes to AI, published as a findings report.
+Sixth wave of a repeated US tracker, and the second to cover other countries. Reports that 48% of US adults say governments should regulate AI assistants, up from 34% in late 2024. The US panel provider changed between waves 4 and 5, so some of the trend may come from that change.
 
-[Report](https://sc.edu/study/colleges_schools/cic/docs/pdfs/wave4_ai_public_opinion_tracker.pdf) · [PDF](https://sc.edu/study/colleges_schools/cic/docs/pdfs/wave4_ai_public_opinion_tracker.pdf) · [Link to this entry](https://commonsignals.org/research/library/#usc-ai-opinion-tracker-w4)
+**Key finding:** 22% of US adults have confidence in AI tools
+
+[Report](https://sc.edu/study/colleges_schools/cic/initiatives/ai/ai_index/) · [PDF](https://sc.edu/study/colleges_schools/cic/docs/pdfs/globalpublicopiniontracker.pdf) · [Link to this entry](https://commonsignals.org/research/library/#usc-ai-opinion-tracker-w6)
 
 ### [AI Index Report 2026: Public opinion chapter](https://hai.stanford.edu/ai-index/2026-ai-index-report/public-opinion)
 
