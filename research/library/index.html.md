@@ -14,6 +14,18 @@ Listing here is not an endorsement. These summaries describe what each study did
 
 Polls, trackers and interview studies of what people think about AI.
 
+### [Foreshocks: How AI is becoming a force in American politics](https://www.seismic.org/thinking/research/foreshocks)
+
+Seismic Foundation · 2026 · two surveys of 4,000 US registered voters each · fieldwork 16 May to 4 June and 25 June to 8 July 2026
+
+survey · US · report
+
+Two national voter surveys, the second testing messages, used to describe three groups forming around AI as a political issue: parents, a lower-income and mostly Democratic "Precariat", and educated professionals split across both parties. Reports that 66% back more rules on AI companies, and that 23% pick catastrophic loss of control as the biggest harm AI could do to society.
+
+**Key finding:** Voters engaged more with the threat of AI out of human control than with predictions of extinction
+
+[Report](https://www.seismic.org/thinking/research/foreshocks) · [PDF](https://drive.google.com/uc?export=download&id=12PtwTbU5LRGljzDS_sgkFiMFEbHAq9cZ) · [Link to this entry](https://commonsignals.org/research/library/#seismic-foreshocks-2026)
+
 ### [AI Public Opinion Tracker wave 4](https://sc.edu/study/colleges_schools/cic/docs/pdfs/wave4_ai_public_opinion_tracker.pdf)
 
 University of South Carolina College of Information and Communications · 2026 · US adults · fieldwork Winter 2025 to 2026
