@@ -4080,6 +4080,18 @@ The first nationally representative UK survey of awareness, experience and attit
 
 Research on how framing, messengers and risk perception shape the way people respond to messages about AI.
 
+### [November AI study: Guardrails, regulations or a slowdown?](https://docs.google.com/document/d/1eExf-qb9z9cd2Hlepg0p86gT-IeM9B5AkKs7uBP_lQs/edit?tab=t.0)
+
+Athena Insights, fielded by Ipsos · 2026 · n=2,148 US adults, and separately n=1,504 registered voters in six battleground states · fieldwork 4 to 13 Nov 2026
+
+experiment · US · poll
+
+Wording experiment: each respondent saw one of three versions of a question on federal action to make AI development safe. Support was lowest for "a slowdown" in both samples, and almost all of the drop came from Republicans and Trump voters. "Guardrails" and "regulations" did about equally well. Preliminary findings.
+
+**Key finding:** Among US adults, 73% supported "guardrails", 71% "regulations" and 66% "a slowdown"
+
+[Memo](https://docs.google.com/document/d/1eExf-qb9z9cd2Hlepg0p86gT-IeM9B5AkKs7uBP_lQs/edit?tab=t.0) · [Link to this entry](https://commonsignals.org/research/library/#athena-guardrails-regulations-slowdown-2026)
+
 ### [From catastrophic to concrete: Reframing AI risk communication for public mobilization](https://arxiv.org/abs/2511.06525)
 
 arXiv preprint 2511.06525 · 2025 · Research paper · fieldwork 2025
