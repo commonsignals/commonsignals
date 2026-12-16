@@ -26,6 +26,66 @@ Two national voter surveys, the second testing messages, used to describe three 
 
 [Report](https://www.seismic.org/thinking/research/foreshocks) · [PDF](https://drive.google.com/uc?export=download&id=12PtwTbU5LRGljzDS_sgkFiMFEbHAq9cZ) · [Link to this entry](https://commonsignals.org/research/library/#seismic-foreshocks-2026)
 
+### [Americans' views of AI turned more negative in 2026](https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/)
+
+Pew Research Center · 2026 · n=5,273 US adults · fieldwork 12 to 18 Oct 2026
+
+survey · US · report
+
+Pew's latest survey of where Americans expect AI to help or harm, with comparisons back to 2024. Reports that 42% think major harm to humans within 20 years is very or extremely likely, up from 35% in 2024, and that 62% worry more about government regulating AI too little than too much.
+
+**Key finding:** 72% say AI is moving too quickly, up from 63% in February 2026
+
+[Report](https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/) · [PDF](https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/PI_2026.12.09_AI-Attitudes_REPORT.pdf) · [Link to this entry](https://commonsignals.org/research/library/#pew-us-ai-attitudes-2026)
+
+### [AI, Morality, and Sentience (AIMS) survey 2026](https://www.sentienceinstitute.org/press/aims-2026-press-release)
+
+Sentience Institute · 2026 · n=1,344 US adults · fieldwork Nov 2026; earlier waves in 2021, 2023, 2024 and 2025
+
+tracker · US · tracker
+
+Fifth wave of a tracker on how Americans see sentient AI. Worry about harm has grown since 2021 while moral concern has fallen: agreement with welfare standards to protect sentient AIs went from 59% to 51%.
+
+**Key finding:** 69% support banning the creation of sentient AI
+
+[Press release](https://www.sentienceinstitute.org/press/aims-2026-press-release) · [All waves](https://www.sentienceinstitute.org/aims-survey) · [Link to this entry](https://commonsignals.org/research/library/#sentience-institute-aims-2026)
+
+### [Americans on AI](https://www.americanson.ai/)
+
+Athena Insights, fielded by NORC at the University of Chicago · 2026 · about 1,000 US adults or more per survey, probability-based panel · every two weeks since June 2026
+
+tracker · US · tracker
+
+Running tracker of how Americans feel about AI, the harms they see and what they want from government, broken down by 24 demographic groups. It updates every two weeks, so check the site for current figures.
+
+**Key finding:** 68% were concerned about AI and 21% excited in the survey of 3 to 7 December 2026
+
+[Tracker](https://www.americanson.ai/) · [Methodology](https://www.americanson.ai/methodology/) · [Link to this entry](https://commonsignals.org/research/library/#athena-americans-on-ai-2026)
+
+### [The AI safety majority: Public opinion on regulation of advanced AI](https://theaipi.org/wp-content/uploads/2026/06/AIPI_AI_Safety_Majority_Report.pdf)
+
+AI Policy Institute · 2026 · n=1,007 US likely voters, opt-in online panel · fieldwork 10 to 11 June 2026
+
+poll · US · report
+
+Asks about federal oversight of advanced AI in eight different ways to see how far wording moves the answer. Mandatory standards, set against no regulation, drew the most support; national-security testing of the most capable models drew the least.
+
+**Key finding:** Support for federal oversight ran from 59% to 78% depending on the wording
+
+[Report](https://theaipi.org/wp-content/uploads/2026/06/AIPI_AI_Safety_Majority_Report.pdf) · [Link to this entry](https://commonsignals.org/research/library/#aipi-ai-safety-majority-2026)
+
+### [The UK AI Compass: What the UK thinks, feels and wants from AI regulation](https://doi.org/10.5281/zenodo.20562396)
+
+Daniel Stone, Diffusion · 2026 · n=2,911 UK adults, plus five focus groups and message testing · fieldwork Dec 2025
+
+segmentation · UK · report
+
+Sorts the UK public into six mindsets by how they think and feel about AI, and tests five policy messages with moment-by-moment ratings. Reports that 85% want stronger laws to make AI safe, and that the best-scoring messages named who is responsible, what is at stake and what should be done.
+
+**Key finding:** 69% of UK adults are concerned about the future of AI and 19% are excited
+
+[Report](https://doi.org/10.5281/zenodo.20562396) · [Link to this entry](https://commonsignals.org/research/library/#diffusion-uk-ai-compass-2026)
+
 ### [AI Public Opinion Tracker wave 4](https://sc.edu/study/colleges_schools/cic/docs/pdfs/wave4_ai_public_opinion_tracker.pdf)
 
 University of South Carolina College of Information and Communications · 2026 · US adults · fieldwork Winter 2025 to 2026
@@ -79,6 +139,18 @@ interviews · Global · report
 AI-led interviews with 80,508 Claude.ai users in 159 countries; existential risk is the least-raised of 13 concerns. An interview study of Claude users, not a representative poll.
 
 [Report](https://www.anthropic.com/features/81k-interviews) · [What people worry about](https://www.anthropic.com/features/81k-interviews#:~:text=WHAT%20PEOPLE%20WORRY%20ABOUT) · [Link to this entry](https://commonsignals.org/research/library/#anthropic-81k-interviews-2026)
+
+### [Great (public) expectations](https://www.adalovelaceinstitute.org/policy-briefing/great-expectations/)
+
+Ada Lovelace Institute, fielded by MEL Research · 2025 · n=1,928 UK adults · fieldwork 8 to 25 Sept 2025
+
+survey · UK · report
+
+Nationally representative survey on what people expect from AI governance. Reports that 89% back giving regulators the power to halt harmful AI, and that 84% are concerned government will favour the tech sector over the public when it regulates.
+
+**Key finding:** 89% would hold AI back until it is proven safe, even at the cost of speed
+
+[Report](https://www.adalovelaceinstitute.org/policy-briefing/great-expectations/) · [PDF](https://www.adalovelaceinstitute.org/wp-content/uploads/pdfs/32877/great-public-expectations.pdf) · [Link to this entry](https://commonsignals.org/research/library/#ada-great-public-expectations-2025)
 
 ### [On the razor's edge: AI vs. everything we care about](https://report2025.seismic.org/)
 
@@ -230,6 +302,18 @@ The first nationally representative UK survey of awareness, experience and attit
 
 Research on how framing, messengers and risk perception shape the way people respond to messages about AI.
 
+### [A security warning about AI raises support for new AI laws](https://yougov.com/en-gb/articles/56154-a-security-warning-about-ai-raises-support-for-new-ai-laws)
+
+YouGov · 2026 · n=2,001 adults in Great Britain, split at random into four groups · fieldwork 8 to 9 Dec 2026
+
+experiment · UK · poll
+
+Message experiment run days after the head of MI6 warned about AI. A security official's warning raised support for new laws. A minister's argument that pausing AI isn't possible had no effect, and neither message significantly changed how worried people were about national security.
+
+**Key finding:** 91% supported new AI laws after reading the warning, against 82% shown no message
+
+[Report](https://yougov.com/en-gb/articles/56154-a-security-warning-about-ai-raises-support-for-new-ai-laws) · [Link to this entry](https://commonsignals.org/research/library/#yougov-gb-security-warning-2026)
+
 ### [November AI study: Guardrails, regulations or a slowdown?](https://docs.google.com/document/d/1eExf-qb9z9cd2Hlepg0p86gT-IeM9B5AkKs7uBP_lQs/edit?tab=t.0)
 
 Athena Insights, fielded by Ipsos · 2026 · n=2,148 US adults, and separately n=1,504 registered voters in six battleground states · fieldwork 4 to 13 Nov 2026
@@ -241,6 +325,30 @@ Wording experiment: each respondent saw one of three versions of a question on f
 **Key finding:** Among US adults, 73% supported "guardrails", 71% "regulations" and 66% "a slowdown"
 
 [Memo](https://docs.google.com/document/d/1eExf-qb9z9cd2Hlepg0p86gT-IeM9B5AkKs7uBP_lQs/edit?tab=t.0) · [Link to this entry](https://commonsignals.org/research/library/#athena-guardrails-regulations-slowdown-2026)
+
+### [Framing artificial intelligence: risk and benefit narratives in a preregistered experiment in Denmark](https://doi.org/10.1007/s00146-026-03136-0)
+
+Anton Gugushvili and Filip Lennert, AI & Society 41, 8971-8986 · 2026 · n=1,400 adults in Denmark aged 25 to 64 · fieldwork 9 to 16 Dec 2024
+
+experiment · Denmark · paper
+
+Preregistered experiment setting a risk-focused message and a benefit-focused message against a neutral definition of AI. The benefit message made people more positive about AI's effect on society. The risk message made no significant difference, and neither changed views on AI eroding people's skills.
+
+**Key finding:** Benefit framing shifted opinion of AI; risk framing did not
+
+[Paper](https://doi.org/10.1007/s00146-026-03136-0) · [Link to this entry](https://commonsignals.org/research/library/#gugushvili-lennert-2026-framing-ai-denmark)
+
+### [Which AI harms and risks will mobilise the public to act?](https://www.socialchangelab.org/research/which-ai-harms-and-risks.html)
+
+Markus Ostarek, Cathy Rogers, Ben Kenward and Sam Nadel, Social Change Lab · 2026 · n=3,467 UK adults, randomised trial
+
+experiment · UK · report
+
+Randomised trial in which people read a short news-style piece about one of eleven AI harms, or nothing. AI-enabled warfare was the only harm to shift concern, policy support and voting intentions alike. Environmental harms did most to raise willingness to act, and anger predicted willingness to act where anxiety did not.
+
+**Key finding:** Extinction risk came last of eleven harms for raising direct concern
+
+[Report](https://www.socialchangelab.org/research/which-ai-harms-and-risks.html) · [PDF](https://zenodo.org/records/18937001/files/Which%20AI%20harms%20and%20risks%20will%20mobilise%20the%20public%20to%20act%20-%20Social%20Change%20Lab%20-%20March%202026.pdf?download=1) · [Link to this entry](https://commonsignals.org/research/library/#social-change-lab-ai-harms-2026)
 
 ### [From catastrophic to concrete: Reframing AI risk communication for public mobilization](https://arxiv.org/abs/2511.06525)
 
