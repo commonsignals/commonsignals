@@ -1180,7 +1180,7 @@ Concern about AI and jobs by age and vote. TUC and Survation, 2025.
 
 Other surveys show the same pattern:
 
-- In [Diffusion's survey](https://diffusion-beta.netlify.app/assets/Diffusion-UK-AI-Compass-Report.pdf) of 2,911 UK adults, 74% expected AI to reduce the number of jobs available, while only 10% expected it to create them.
+- In [Diffusion's survey](https://doi.org/10.5281/zenodo.20562396) of 2,911 UK adults, 74% expected AI to reduce the number of jobs available, while only 10% expected it to create them.
 - In the US, 74% of adults say AI is making job security worse, compared with 13% who say better ([Americans on AI](https://www.americanson.ai/), October-November 2026).
 - People also have a clear view on who profits: 68% of UK adults expect AI to benefit mainly the wealthiest households and corporations, while just 10% expect it to benefit working- or middle-class families (Diffusion).
 
@@ -1205,9 +1205,9 @@ Automation isn't the weather; someone decides to do it, and the public already a
 
 The decision, in the company's own words. Amazon. Captured 24 November 2026.
 
-**The evidence:** In [Diffusion's forced-choice UK survey](https://diffusion-beta.netlify.app/assets/Diffusion-UK-AI-Compass-Report.pdf), 63.5% of adults chose reining in the power of billionaires over supporting business and engineers to drive growth (27.1%). Reform UK voters split 55% to 34% the same way.
+**The evidence:** In [Diffusion's forced-choice UK survey](https://doi.org/10.5281/zenodo.20562396), 63.5% of adults chose reining in the power of billionaires over supporting business and engineers to drive growth (27.1%). Reform UK voters split 55% to 34% the same way.
 
-In [Diffusion's dial tests](https://diffusion-beta.netlify.app/articles/uk-compass-report) (scored 0 to 100, with 50 as neutral), the messages that scored highest, and held up on reflection, named a specific actor, a concrete harm, and a clear remedy. The top scorer of all five (75.4) was actually a work-related copyright message: requiring consent and payment before AI companies use what people have created.
+In [Diffusion's dial tests](https://doi.org/10.5281/zenodo.20562396) (scored 0 to 100, with 50 as neutral), the messages that scored highest, and held up on reflection, named a specific actor, a concrete harm, and a clear remedy. The top scorer of all five (75.4) was actually a work-related copyright message: requiring consent and payment before AI companies use what people have created.
 
 One caution from those same dial tests: Diffusion's workers message included a line accusing global corporations of replacing British workers and sending profits overseas. At that line, scores among two of six audience groups dipped just below neutral (47.5 and 48.9).
 
@@ -1255,7 +1255,7 @@ Extending it to oversight of AI labs is an untested step, but a logical one: Tri
 
 ## And a don't: nostalgia for the British worker
 
-[Diffusion's UK dial-test message](https://diffusion-beta.netlify.app/articles/uk-compass-report) on AI and jobs opened with a patriotic picture of the industrial worker. Don't use that framing. While the substance of the message engaged every audience group, the opening split the room: Alarmed Populists rated the message 79.4, while Hopeful Regulators gave it 69.6.
+[Diffusion's UK dial-test message](https://doi.org/10.5281/zenodo.20562396) on AI and jobs opened with a patriotic picture of the industrial worker. Don't use that framing. While the substance of the message engaged every audience group, the opening split the room: Alarmed Populists rated the message 79.4, while Hopeful Regulators gave it 69.6.
 
 In two focus groups of service-economy professionals, five of nine participants rejected the opening outright. One employment lawyer suggested naming workers in call centres, hospitals, warehouses and classrooms instead; her advice was to keep the substance and "lose the flag." Diffusion's own recommendation is the same: keep the named actor and the remedy, and open with today's workforce.
 
@@ -1314,13 +1314,13 @@ Partly. The strongest support for leading with jobs is American: the US message 
 ## Sources
 
 - TUC, [worker first AI strategy and Survation poll](https://www.tuc.org.uk/node/531493), 2,605 UK adults, fieldwork July 2025, published 27 August 2025 (Tested for poll figures; Observed for the strategy as a campaign example).
-- Diffusion, [The UK AI Compass](https://diffusion-beta.netlify.app/assets/Diffusion-UK-AI-Compass-Report.pdf), survey of 2,911 UK adults, December 2025, plus [dial-test and focus-group results](https://diffusion-beta.netlify.app/articles/uk-compass-report) (Tested for survey and dial tests; focus groups are qualitative).
+- Diffusion, [The UK AI Compass](https://doi.org/10.5281/zenodo.20562396), survey of 2,911 UK adults, December 2025, plus [dial-test and focus-group results](https://doi.org/10.5281/zenodo.20562396) (Tested for survey and dial tests; focus groups are qualitative).
 - Americans on AI, [biweekly US tracker](https://www.americanson.ai/), Athena Insights and NORC, surveys fielded 22 October to 8 November 2026 (Tested).
 - Philip Trippenbach, Jai Bhambra, Isabella Scala and Rowan Emslie, [From catastrophic to concrete](https://arxiv.org/abs/2511.06525), preprint, November 2025. Message test with 1,063 US adults, fielded 20 to 21 October 2025 (Tested); focus-group finding is qualitative.
 - Markus Ostarek, Cathy Rogers, Ben Kenward and Sam Nadel (Social Change Lab), [Which AI harms and risks will mobilise the public to act?](https://www.socialchangelab.org/research/which-ai-harms-and-risks.html), randomised trial with 3,467 UK adults, 2026 (Tested).
 - Amazon, [message from CEO Andy Jassy on generative AI](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-on-generative-ai), 17 June 2025.
 - PauseAI, [AI is not just coming for your job](https://pauseai.info/ai-not-just-coming-for-your-job), May 2026 (Observed).
-- Message test details (Tested): In [Diffusion's dial tests](https://diffusion-beta.netlify.app/articles/uk-compass-report), the copyright message scored 75.4 out of 100 (highest of five) and the workers message scored 72.2. Alarmed Populists rated the workers message 79.4; Hopeful Regulators rated it 69.6.
+- Message test details (Tested): In [Diffusion's dial tests](https://doi.org/10.5281/zenodo.20562396), the copyright message scored 75.4 out of 100 (highest of five) and the workers message scored 72.2. Alarmed Populists rated the workers message 79.4; Hopeful Regulators rated it 69.6.
 
 ## Related research
 
@@ -1353,7 +1353,7 @@ This is the second of seven issue guides expanding the short versions in [How to
 
 ## Does the public want AI regulated?
 
-Yes, so you do not need to convince people that AI needs rules. In [Diffusion's survey](https://diffusion-beta.netlify.app/assets/Diffusion-UK-AI-Compass-Report.pdf) of 2,911 UK adults, 85% said the UK needs stronger laws to make AI safe, and 10% would rather trust companies to regulate themselves.
+Yes, so you do not need to convince people that AI needs rules. In [Diffusion's survey](https://doi.org/10.5281/zenodo.20562396) of 2,911 UK adults, 85% said the UK needs stronger laws to make AI safe, and 10% would rather trust companies to regulate themselves.
 
 The [Ada Lovelace Institute](https://www.adalovelaceinstitute.org/policy-briefing/great-expectations/) found that 89% of UK adults think it is important that AI is regulated independently, and 89% that AI products shouldn't be rolled out until they are proven safe, even if that slows things down.
 
@@ -1373,7 +1373,7 @@ Independent regulators are viewed more favourably than any other institution in 
 
 Separately, and not from a dial test, news audiences reach for the same idea unprompted. Under the [Amanpour interview](https://commonsignals.org/problem-they-created-rogue-ai-agents-openai-huggingface-amanpour-khlaaf) in which Heidy Khlaaf framed the incident involving a swarm of OpenAI research agents as a question of accountability, 12.4% of comments called for watchdogs, oversight, prosecution or action by Congress, more than double the roughly 5% under earlier videos in our series (Observed). This shows appetite for the idea, not that the powers drove the dial-test gain.
 
-**The evidence:** Independent regulators scored net +26 in Diffusion's survey (net score is the share favourable minus the share unfavourable), against -24 for AI technology companies. The regulator message finished at [72.7 out of 100](https://diffusion-beta.netlify.app/articles/uk-compass-report), second of the five messages tested. By contrast, the AI Security Institute, asked about by name, scored net -8, well below independent regulators in general. The powers themselves have wide support: 89% of UK adults say government and regulators should have the authority to halt the use or sale of any AI system found to cause harm ([Ada Lovelace Institute](https://www.adalovelaceinstitute.org/policy-briefing/great-expectations/), Tested).
+**The evidence:** Independent regulators scored net +26 in Diffusion's survey (net score is the share favourable minus the share unfavourable), against -24 for AI technology companies. The regulator message finished at [72.7 out of 100](https://doi.org/10.5281/zenodo.20562396), second of the five messages tested. By contrast, the AI Security Institute, asked about by name, scored net -8, well below independent regulators in general. The powers themselves have wide support: 89% of UK adults say government and regulators should have the authority to halt the use or sale of any AI system found to cause harm ([Ada Lovelace Institute](https://www.adalovelaceinstitute.org/policy-briefing/great-expectations/), Tested).
 
 **Put it into practice:** "An independent watchdog that can test AI before it's released, investigate when things go wrong, and switch off dangerous systems." Set that against "better AI governance", which gives people nothing to picture.
 
@@ -1403,7 +1403,7 @@ The government made its own promise. In the July 2024 King's Speech, the governm
 
 What was promised, and what happened. ControlAI. Captured 7 November 2026.
 
-**The evidence:** In [Diffusion's dial tests](https://diffusion-beta.netlify.app/articles/uk-compass-report), the highest-scoring messages named a specific actor, a tangible consequence and a clear remedy. Messages that offered hope without anyone accountable did well in the moment and faded on reflection. No tested message used the promise-versus-outcome structure, so the gap framing is an application of the accountable-actor finding, not something the dial tests measured directly.
+**The evidence:** In [Diffusion's dial tests](https://doi.org/10.5281/zenodo.20562396), the highest-scoring messages named a specific actor, a tangible consequence and a clear remedy. Messages that offered hope without anyone accountable did well in the moment and faded on reflection. No tested message used the promise-versus-outcome structure, so the gap framing is an application of the accountable-actor finding, not something the dial tests measured directly.
 
 **Put it into practice:** "OpenAI promised a safety report for every significant release. Then it launched GPT-4.1 without one." Or: "In 2024 the government promised legislation for the most powerful AI models. There is still no government bill."
 
@@ -1471,7 +1471,7 @@ Partly. Most of the support figures are British, though 79% of American adults a
 
 ## Sources
 
-- Diffusion, [The UK AI Compass](https://diffusion-beta.netlify.app/assets/Diffusion-UK-AI-Compass-Report.pdf), survey of 2,911 UK adults, December 2025, and [dial-test results](https://diffusion-beta.netlify.app/articles/uk-compass-report).
+- Diffusion, [The UK AI Compass](https://doi.org/10.5281/zenodo.20562396), survey of 2,911 UK adults, December 2025, and [dial-test results](https://doi.org/10.5281/zenodo.20562396).
 - Ada Lovelace Institute, [Great (public) expectations](https://www.adalovelaceinstitute.org/policy-briefing/great-expectations/), 1,928 UK adults, fieldwork September 2025, published December 2025.
 - Americans on AI, [biweekly US tracker](https://www.americanson.ai/), Athena Insights and NORC, surveys fielded 8 to 26 October 2026.
 - Joint Committee on Human Rights, [Human Rights and the Regulation of AI](https://publications.parliament.uk/pa/jt5902/jtselect/jtrights/160/report.html), HC 160 / HL Paper 56, 14 September 2026.
@@ -1482,8 +1482,8 @@ Partly. Most of the support figures are British, though 79% of American adults a
 - UK government, [A pro-innovation approach to AI regulation](https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach), 2023.
 - ControlAI, [Artificial Guarantees](https://controlai.org/artificial-guarantees).
 - PauseAI, [report on its Google DeepMind protest](https://pauseai.substack.com/p/we-held-the-largest-ai-safety-protest), 2025.
-- Message test details (Tested): the independent-regulator message scored 72.7/100 in [Diffusion's dial tests](https://diffusion-beta.netlify.app/articles/uk-compass-report), second of five, and gained 11 to 18 points in every mindset during the passage describing its powers. The innovation and growth message finished fourth, at 67.1.
-- Sovereignty split test (Tested): the share rating AI sovereignty extremely or very important was 53% with neutral wording, 63% with a US-dependence frame and 55% with a China frame ([Diffusion](https://diffusion-beta.netlify.app/articles/uk-compass-report)).
+- Message test details (Tested): the independent-regulator message scored 72.7/100 in [Diffusion's dial tests](https://doi.org/10.5281/zenodo.20562396), second of five, and gained 11 to 18 points in every mindset during the passage describing its powers. The innovation and growth message finished fourth, at 67.1.
+- Sovereignty split test (Tested): the share rating AI sovereignty extremely or very important was 53% with neutral wording, 63% with a US-dependence frame and 55% with a China frame ([Diffusion](https://doi.org/10.5281/zenodo.20562396)).
 - [Comments on the Amanpour interview with Heidy Khlaaf](https://commonsignals.org/problem-they-created-rogue-ai-agents-openai-huggingface-amanpour-khlaaf) (Observed): 12.4% of comments used regulation-type language, against roughly 5% under earlier videos in the series, and 4.7% named the US administration as the reason nothing would happen.
 
 ## Related research
@@ -1616,7 +1616,7 @@ H1 to H9 keep the numbering of the nine patterns on our earlier findings page. H
 - **Status:** contested. This is the hypothesis we most want tested.
 - **Evidence for:** under the reel it was the one frame both sides used. Under Cotra, 93 comments centred OpenAI's conduct and 74 of them were coded mixed. Under Khlaaf the frame took 23% of comments and 56% of likes. On X, replies blaming greed agreed with Coxon 74% of the time.
 - **Evidence against:** under the debate's Shorts trailer, comments saying the people who control AI are the danger held 41% of likes, and commenters set that against the risk case. The frame may replace the risk argument instead of carrying it.
-- **Tested elsewhere:** in [Diffusion's dial tests](https://diffusion-beta.netlify.app/articles/uk-compass-report) with a nationally representative UK sample, the strongest messages named who is responsible, the choice they are making, what is at stake and what should be done. That supports leading with responsibility. It does not test whether the frame carries the risk argument or replaces it, which is why H8 stays contested. Principle 10 of our guide, which grades [connecting present-day harms and catastrophic risk](https://commonsignals.org/how-to-communicate-about-ai-safety#10-connect-present-day-harms-and-catastrophic-risk-instead-of-ranking-them) as tested, rests on evidence about leading with a concrete harm, not about who is blamed.
+- **Tested elsewhere:** in [Diffusion's dial tests](https://doi.org/10.5281/zenodo.20562396) with a nationally representative UK sample, the strongest messages named who is responsible, the choice they are making, what is at stake and what should be done. That supports leading with responsibility. It does not test whether the frame carries the risk argument or replaces it, which is why H8 stays contested. Principle 10 of our guide, which grades [connecting present-day harms and catastrophic risk](https://commonsignals.org/how-to-communicate-about-ai-safety#10-connect-present-day-harms-and-catastrophic-risk-instead-of-ranking-them) as tested, rests on evidence about leading with a concrete harm, not about who is blamed.
 - **Test:** an accountability frame against a machine-agency frame, measuring agreement with the risk case as well as with the frame, with and without a policy ask.
 - **Who needs the answer:** existential-risk and present-day-harms organisations deciding whether they can share a message.
 
@@ -1766,7 +1766,7 @@ Never issue a warning without giving people an immediate step to take. Without a
 
 **The case study:** The UK currently has no statutory AI regulator. The [AI Security Institute](https://www.aisi.gov.uk) lacks the legal power to test models before they are released. In September 2026, the Joint Committee on Human Rights [recommended](https://ppc.land/uk-government-faces-2-month-deadline-to-answer-mps-and-peers-on-ai-law/) giving the Institute legal powers, including pre-release testing, and creating a regulator able to recall unsafe systems.
 
-**The evidence:** Messages calling for an independent regulator with the power to inspect, audit, and shut down dangerous systems [scored 72.7/100](https://diffusion-beta.netlify.app/articles/uk-compass-report), ranking second overall.
+**The evidence:** Messages calling for an independent regulator with the power to inspect, audit, and shut down dangerous systems [scored 72.7/100](https://doi.org/10.5281/zenodo.20562396), ranking second overall.
 
 **Put it into practice:** Give your audience a specific decision-maker to target: the UK government, whose formal reply to the committee is due in November 2026. "The government must create a regulator with the legal power to recall unsafe systems."
 
@@ -1823,13 +1823,13 @@ The controlled message tests are the stronger support for this point, and they s
 ## Sources
 
 - Americans on AI, [biweekly US tracker](https://www.americanson.ai/), Athena Insights and NORC, June to October 2026.
-- Diffusion, [The UK AI Compass](https://diffusion-beta.netlify.app/assets/Diffusion-UK-AI-Compass-Report.pdf), survey of 2,911 UK adults, December 2025.
+- Diffusion, [The UK AI Compass](https://doi.org/10.5281/zenodo.20562396), survey of 2,911 UK adults, December 2025.
 - Reuters, [report on OpenAI's agents and the Hugging Face breach](https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24/), 24 July 2026.
 - Dario Amodei, [The urgency of interpretability](https://www.darioamodei.com/post/the-urgency-of-interpretability), April 2025.
 - PPC Land, [report on the Joint Committee on Human Rights' AI recommendations](https://ppc.land/uk-government-faces-2-month-deadline-to-answer-mps-and-peers-on-ai-law/), 3 October 2026.
 - Trippenbach and colleagues, [US message trial](https://arxiv.org/abs/2511.06525), 1,063 adults.
 - Social Change Lab, [Which AI harms and risks](https://www.socialchangelab.org/research/which-ai-harms-and-risks.html), 3,467 UK adults.
-- Message test details (Tested): the independent-regulator message scored 72.7/100 in [national dial tests](https://diffusion-beta.netlify.app/articles/uk-compass-report), ranking second overall.
+- Message test details (Tested): the independent-regulator message scored 72.7/100 in [national dial tests](https://doi.org/10.5281/zenodo.20562396), ranking second overall.
 - [Public forum tracking of the OpenAI breach story](https://commonsignals.org/openai-and-shut-metr-hugging-face) (Observed): acceptance rose from 51% to 69% after independent verification, and dismissals as a "marketing stunt" dropped.
 - [Online replies to Jacob Coxon's resignation](https://commonsignals.org/coxon-resignation-x-analysis) (Observed): 43% agreeing, 40% disagreeing.
 
@@ -1892,7 +1892,7 @@ Every claim in this guide carries one of three grades:
 
 ### What we know
 
-- **Most people are already worried** (Tested). In the UK, 69% say they are more concerned than excited about AI ([Diffusion, 2026](https://diffusion-beta.netlify.app/assets/Diffusion-UK-AI-Compass-Report.pdf)). In the US, 70% are concerned and only 21% are excited ([Americans on AI, October 2026](https://www.americanson.ai/)).
+- **Most people are already worried** (Tested). In the UK, 69% say they are more concerned than excited about AI ([Diffusion, 2026](https://doi.org/10.5281/zenodo.20562396)). In the US, 70% are concerned and only 21% are excited ([Americans on AI, October 2026](https://www.americanson.ai/)).
 - **They want rules** (Tested). 89% of UK adults say AI products should not be rolled out until proven safe, even if that slows things down ([Ada Lovelace Institute, 2025](https://www.adalovelaceinstitute.org/policy-briefing/great-expectations/)).
 - **They feel they have little say** (Tested). 67% of Americans say AI is coming into their lives whether they want it or not; only 16% say people like them can shape it ([Americans on AI](https://www.americanson.ai/)).
 - **Extinction is the weakest entry point, while belief in loss of control is rising** (Tested). Warnings about human extinction ranked dead last in driving action across [two message tests](https://commonsignals.org/how-to-communicate-about-ai-safety#1-start-from-what-people-already-worry-about). Meanwhile, the share of Americans who say AI already acts outside its developers' intent rose from 28% to 43% between June and October 2026.
@@ -1926,7 +1926,7 @@ The public already has firm views on artificial intelligence. A communicator's j
 
 ### In the UK
 
-Public concern outweighs excitement by more than three to one. In [Diffusion's survey](https://diffusion-beta.netlify.app/assets/Diffusion-UK-AI-Compass-Report.pdf) of 2,911 UK adults (YouGov, December 2025), 69% said they were more concerned than excited about AI, and 65% said it was developing too fast (versus 2% who said too slowly).
+Public concern outweighs excitement by more than three to one. In [Diffusion's survey](https://doi.org/10.5281/zenodo.20562396) of 2,911 UK adults (YouGov, December 2025), 69% said they were more concerned than excited about AI, and 65% said it was developing too fast (versus 2% who said too slowly).
 
 People strongly favour statutory laws over voluntary corporate promises. Given the choice, 85% said strong laws are needed to force companies to make AI safe; only 10% thought companies should be trusted to self-regulate. The [Ada Lovelace Institute](https://www.adalovelaceinstitute.org/policy-briefing/great-expectations/) found the same pattern in September 2025: 89% said independent regulation is essential, and 89% said products should not be released until proven safe, even if safety checks slow deployment.
 
@@ -2019,7 +2019,7 @@ A running count makes the collective visible. Future of Life Institute.
 
 Public concern needs a clear target. Messages that name the company, the bad choice, and the legal fix work far better than vague statements about what "AI might do."
 
-- **What the evidence says:** In Diffusion's [dial tests of policy arguments](https://diffusion-beta.netlify.app/articles/uk-compass-report), messages scored highest when they named who was responsible, the harm, and the remedy (Tested). The top-performing message called for protecting creators' work from uncredited theft (75.4/100), followed by an independent public regulator with powers to inspect, audit, and shut down dangerous systems (72.7/100). A message promoting corporate innovation that named no specific actors opened well but finished last (67.1/100). Furthermore, 63.5% of respondents, including 55% of Reform UK voters, favoured reining in tech billionaires over cutting red tape (Tested).
+- **What the evidence says:** In Diffusion's [dial tests of policy arguments](https://doi.org/10.5281/zenodo.20562396), messages scored highest when they named who was responsible, the harm, and the remedy (Tested). The top-performing message called for protecting creators' work from uncredited theft (75.4/100), followed by an independent public regulator with powers to inspect, audit, and shut down dangerous systems (72.7/100). A message promoting corporate innovation that named no specific actors opened well but finished last (67.1/100). Furthermore, 63.5% of respondents, including 55% of Reform UK voters, favoured reining in tech billionaires over cutting red tape (Tested).
 - **In practice:** ControlAI's [Artificial Guarantees](https://controlai.org/artificial-guarantees) project pairs tech companies' public safety promises with what they actually did afterward, such as promising full safety reports but shipping commercial models without basic [documentation](https://commonsignals.org/glossary#model-card-and-system-card). PauseAI [protested](https://pauseai.substack.com/p/we-held-the-largest-ai-safety-protest) outside Google DeepMind when it released Gemini 2.5 Pro without the [promised safety data](https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024), using a comparison that hit the headlines: commercial AI companies face less safety oversight than [high-street sandwich shops](https://www.aol.com/protesters-accuse-google-breaking-promises-225401661.html).
 
 ![ControlAI tracker entry setting an OpenAI commitment against the GPT-4.1 launch](https://commonsignals.org/assets/toolkit/S05-controlai-artificial-guarantees-gpt41.png)
@@ -2057,7 +2057,7 @@ A 2023 US figure, shown without its date or country. PauseAI.
 
 Abstract warnings about human extinction fall flat with a general audience. Ground your arguments in documented technical failures and real-world mechanics, adjusting how much extinction language you use based on who is listening.
 
-- **What the evidence says:** Direct [extinction warnings](https://commonsignals.org/glossary#existential-risk-x-risk) came dead last in both message trials (Tested). [Social Change Lab](https://www.socialchangelab.org/research/which-ai-harms-and-risks.html) found that reading factual reports on autonomous weapons made people more worried about catastrophic outcomes than reading essays on human extinction did (Tested). Furthermore, [Diffusion's message](https://diffusion-beta.netlify.app/articles/uk-compass-report) about keeping AI under human control briefly provoked net disagreement before recovering (Tested). In contrast, [78% of Americans](https://www.americanson.ai/) already view loss of control (systems acting outside their developers' intent) as likely or currently happening (Tested).
+- **What the evidence says:** Direct [extinction warnings](https://commonsignals.org/glossary#existential-risk-x-risk) came dead last in both message trials (Tested). [Social Change Lab](https://www.socialchangelab.org/research/which-ai-harms-and-risks.html) found that reading factual reports on autonomous weapons made people more worried about catastrophic outcomes than reading essays on human extinction did (Tested). Furthermore, [Diffusion's message](https://doi.org/10.5281/zenodo.20562396) about keeping AI under human control briefly provoked net disagreement before recovering (Tested). In contrast, [78% of Americans](https://www.americanson.ai/) already view loss of control (systems acting outside their developers' intent) as likely or currently happening (Tested).
 - **Where studies disagree:** Aides warned campaigners that MPs would refuse to sign anything containing the word "extinction," yet ControlAI [secured signatures from more than 100 parliamentarians](https://controlai.org/blog/briefing-140-lawmakers-on-ai) while keeping the word in the statement they signed (Observed). In-depth, face-to-face briefings seem to follow different rules from social media posts.
 - **In practice:** [ControlAI pairs clear claims with clear remedies](https://controlai.org/): independent oversight and bans on runaway models. The [media coverage of OpenAI's Hugging Face incident](https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24/) gave the public a concrete, real-world case study showing that loss of control is an engineering reality, not science fiction.
 
@@ -2078,7 +2078,7 @@ Agreement with the risk case under four cuts of one debate. Common Signals.
 
 Who delivers an argument changes how people hear it. Put forward spokespeople who already hold public credibility, and assume their backgrounds, funding, and career histories will be closely inspected.
 
-- **What the evidence says:** [Trust depends on perceived independence and shared values](https://doi.org/10.1111/j.1559-1816.2004.tb02547.x) (Established). In [Diffusion's favourability polling](https://diffusion-beta.netlify.app/articles/uk-compass-report), independent regulators scored highest (+26 net favourability), followed by the police (+19), civil liberties groups (+15), and trade unions (+15). Tech companies scored -24, US tech firms scored -33, and Elon Musk scored -53 (Tested). [Comment tracking](https://commonsignals.org/problem-they-created-rogue-ai-agents-openai-huggingface-amanpour-khlaaf) shows that while the public rewards calm, measured technical experts, online audiences quickly check a spokesperson's career history for conflicts of interest (Observed).
+- **What the evidence says:** [Trust depends on perceived independence and shared values](https://doi.org/10.1111/j.1559-1816.2004.tb02547.x) (Established). In [Diffusion's favourability polling](https://doi.org/10.5281/zenodo.20562396), independent regulators scored highest (+26 net favourability), followed by the police (+19), civil liberties groups (+15), and trade unions (+15). Tech companies scored -24, US tech firms scored -33, and Elon Musk scored -53 (Tested). [Comment tracking](https://commonsignals.org/problem-they-created-rogue-ai-agents-openai-huggingface-amanpour-khlaaf) shows that while the public rewards calm, measured technical experts, online audiences quickly check a spokesperson's career history for conflicts of interest (Observed).
 - **In practice:** The Future of Life Institute launched its [2025 superintelligence statement](https://superintelligence-statement.org/) with [signatories from across the political spectrum](https://www.ansa.it/amp/english/news/science_tecnology/2025/10/24/from-bannon-to-prince-harry800-against-ai-superintelligence_f2eb5ba8-a159-4e9b-ab1f-7b666f6e50d7.html). When chatbots imitating deceased teenagers [surfaced online](https://qradio.com/news/q-radio-national-news/a-gut-punch-character-ai-criticised-over-horrific-brianna-ghey-and-molly-russell-chatbots), the [Molly Rose Foundation](https://mollyrosefoundation.org) and [bereaved families](https://www.thestar.com.my/tech/tech-news/2026/03/11/ai-incites-a-new-wave-of-grieving-parents-fighting-for-online-safety) spoke with moral authority that technical researchers could not match.
 - **Where it misfired:** During the [Diary of a CEO panel](https://www.youtube.com/watch?v=OhOmLqR5nN4), [31% of audience comments](https://commonsignals.org/cant-we-just-unplug-it-doac-ai-debate-comment-analysis) focused on tech-optimist Andrew McAfee, mostly his combative style, rather than the arguments (Observed). The debate format turned the communicators into the story, leading viewers to judge the personalities rather than the risks.
 - **Try this:** Frontline professionals, affected parents, independent safety auditors, and former tech company engineers who resigned on ethical grounds. Prepare them thoroughly for questions about their past employers and funding.
@@ -2108,7 +2108,7 @@ Under the accountability version of the story, most commenters agreed with Khlaa
 
 Ordinary people describe AI as a brain or a machine. Politicians and tech executives describe it as an unstoppable journey or a global race. Use the public's words.
 
-- **What the evidence says:** In [Diffusion's study](https://diffusion-beta.netlify.app/articles/uk-compass-report) of 2,758 UK citizens, the most common metaphors for AI were a body/brain (23.8%) and a machine (21.9%). While political elites described AI as an inevitable "journey" in 19% of their metaphors, that image appeared in only 2.3% of ordinary citizens' descriptions (Tested). The "machine" metaphor provides the best ground for regulation: an engineered machine can be inspected, repaired, held to safety codes, or switched off. Furthermore, framing strong national laws as a way to reduce reliance on foreign tech monopolies raised the share rating them important from 53% to 63%, whereas framing regulation as a race against China raised it only to 55% and divided the audience (Tested).
+- **What the evidence says:** In [Diffusion's study](https://doi.org/10.5281/zenodo.20562396) of 2,758 UK citizens, the most common metaphors for AI were a body/brain (23.8%) and a machine (21.9%). While political elites described AI as an inevitable "journey" in 19% of their metaphors, that image appeared in only 2.3% of ordinary citizens' descriptions (Tested). The "machine" metaphor provides the best ground for regulation: an engineered machine can be inspected, repaired, held to safety codes, or switched off. Furthermore, framing strong national laws as a way to reduce reliance on foreign tech monopolies raised the share rating them important from 53% to 63%, whereas framing regulation as a race against China raised it only to 55% and divided the audience (Tested).
 
 Chart: How the UK public describes AI. Bar chart of how the UK public describes AI: body or brain 23.8%, machine 21.9%, journey 2.3%.
 
@@ -2122,7 +2122,7 @@ How the UK public describes AI. Data: Diffusion, The UK AI Compass (2026), CC BY
 
 Campaigners working on immediate algorithmic harms and those working on extinction risks often treat each other as rivals. Yet research shows their audiences overlap, and a promising narrative bridge between them is the question of who controls the technology.
 
-- **What the evidence says:** [Social Change Lab](https://www.socialchangelab.org/research/ai-safety-movement.html) found persistent fighting between [near-term harm](https://commonsignals.org/glossary#present-day-harms) advocates and long-term risk groups (Observed). Yet [trials](https://www.socialchangelab.org/research/which-ai-harms-and-risks.html) suggest that showing people concrete present-day harms can build concern about large-scale future failures better than direct warnings, though the link has to be built deliberately (Tested). When [Diffusion tested arguments](https://diffusion-beta.netlify.app/articles/uk-compass-report) for restraining tech executives, the message focused on control beat the message focused purely on wealth accumulation among Pragmatic Sceptics and Market Optimists, while the wealth message did better with Alarmed Populists (Tested).
+- **What the evidence says:** [Social Change Lab](https://www.socialchangelab.org/research/ai-safety-movement.html) found persistent fighting between [near-term harm](https://commonsignals.org/glossary#present-day-harms) advocates and long-term risk groups (Observed). Yet [trials](https://www.socialchangelab.org/research/which-ai-harms-and-risks.html) suggest that showing people concrete present-day harms can build concern about large-scale future failures better than direct warnings, though the link has to be built deliberately (Tested). When [Diffusion tested arguments](https://doi.org/10.5281/zenodo.20562396) for restraining tech executives, the message focused on control beat the message focused purely on wealth accumulation among Pragmatic Sceptics and Market Optimists, while the wealth message did better with Alarmed Populists (Tested).
 - **In practice:** ControlAI's [deepfakes campaign](https://controlai.org/past-campaigns/campaign-against-deepfakes) and PauseAI's [jobs campaign](https://pauseai.info/ai-not-just-coming-for-your-job) both open with present-day harms before connecting them to systemic loss of control. In media appearances, framing corporate negligence as a consistent pattern allows communicators to validate immediate harms while highlighting severe future risks.
 - **Where it misfired:** The [short trailer](https://commonsignals.org/cant-we-just-unplug-it-doac-ai-debate-comment-analysis) for the Diary of a CEO debate pit the two sides against each other, using a clip that accused catastrophic risk advocates of wasting energy on hypothetical threats while ignoring current harms. The audience comments split down the middle, copying the fight shown on screen (Observed).
 - **Try this:** "The same companies cutting corners on children's safety and hiring algorithms today admit they are building systems they may not be able to control tomorrow."
@@ -2249,7 +2249,7 @@ Work through these five questions before deciding which mindsets to prioritise:
 
 The [AI safety comms reading list](https://commonsignals.org/ai-safety-comms-reading-list) is the best place to start. Three key sources this guide relies on include:
 
-- [The UK AI Compass](https://diffusion-beta.netlify.app/assets/Diffusion-UK-AI-Compass-Report.pdf), Daniel Stone, Diffusion (2026). Six UK mindsets on AI, dial-tested messages, metaphor analysis, and platform data from a YouGov survey of 2,911 UK adults.
+- [The UK AI Compass](https://doi.org/10.5281/zenodo.20562396), Daniel Stone, Diffusion (2026). Six UK mindsets on AI, dial-tested messages, metaphor analysis, and platform data from a YouGov survey of 2,911 UK adults.
 - [Americans on AI](https://www.americanson.ai/), Athena Insights (2026, ongoing). A biweekly US tracker fielded by NORC, with data and code [open on GitHub](https://github.com/athena-insights/aoai-public).
 - [Great (public) expectations](https://www.adalovelaceinstitute.org/policy-briefing/great-expectations/), Nuala Polo and Roshni Modhvadia, Ada Lovelace Institute (2025). What 1,928 UK adults expect from AI governance.
 
@@ -2769,7 +2769,7 @@ For a fuller, filterable catalogue of polls and framing studies, see the Common 
 - [How people around the world view AI](https://www.pewresearch.org/global/2025/10/15/how-people-around-the-world-view-ai/), Pew Research Center (2025). Concern, excitement and trust in institutions to regulate AI, compared across 25 countries including the UK and Canada.
 - [Trust, attitudes and use of artificial intelligence: a global study 2025](https://kpmg.com/xx/en/our-insights/ai-and-technology/trust-attitudes-and-use-of-ai.html), KPMG and the University of Melbourne (2025). More than 48,000 people in 47 countries. 66% use AI with some regularity and 46% are willing to trust it, and trust has fallen as use has grown since the 2022 edition.
 - [What 81,000 people want from AI](https://www.anthropic.com/features/81k-interviews), Anthropic (2026). AI-led interviews with 80,508 Claude users in 159 countries. Claude users aren't the public, but the ranking still tells you something: unreliability was the most-raised of 13 concerns and existential risk the least.
-- [The UK AI Compass](https://diffusion-beta.netlify.app/assets/Diffusion-UK-AI-Compass-Report.pdf), Daniel Stone, Diffusion (2026). Six UK mindsets on AI, dial-tested messages, metaphor analysis, and platform data from a YouGov survey of 2,911 UK adults.
+- [The UK AI Compass](https://doi.org/10.5281/zenodo.20562396), Daniel Stone, Diffusion (2026). Six UK mindsets on AI, dial-tested messages, metaphor analysis, and platform data from a YouGov survey of 2,911 UK adults.
 - [Americans on AI](https://www.americanson.ai/), Athena Insights (2026, ongoing). A biweekly US tracker fielded by NORC, with data and code [open on GitHub](https://github.com/athena-insights/aoai-public).
 - [Great (public) expectations](https://www.adalovelaceinstitute.org/policy-briefing/great-expectations/), Nuala Polo and Roshni Modhvadia, Ada Lovelace Institute (2025). What 1,928 UK adults expect from AI governance.
 

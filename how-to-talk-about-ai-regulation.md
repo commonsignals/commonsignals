@@ -18,7 +18,7 @@ This is the second of seven issue guides expanding the short versions in [How to
 
 ## Does the public want AI regulated?
 
-Yes, so you do not need to convince people that AI needs rules. In [Diffusion's survey](https://diffusion-beta.netlify.app/assets/Diffusion-UK-AI-Compass-Report.pdf) of 2,911 UK adults, 85% said the UK needs stronger laws to make AI safe, and 10% would rather trust companies to regulate themselves.
+Yes, so you do not need to convince people that AI needs rules. In [Diffusion's survey](https://doi.org/10.5281/zenodo.20562396) of 2,911 UK adults, 85% said the UK needs stronger laws to make AI safe, and 10% would rather trust companies to regulate themselves.
 
 The [Ada Lovelace Institute](https://www.adalovelaceinstitute.org/policy-briefing/great-expectations/) found that 89% of UK adults think it is important that AI is regulated independently, and 89% that AI products shouldn't be rolled out until they are proven safe, even if that slows things down.
 
@@ -38,7 +38,7 @@ Independent regulators are viewed more favourably than any other institution in 
 
 Separately, and not from a dial test, news audiences reach for the same idea unprompted. Under the [Amanpour interview](https://commonsignals.org/problem-they-created-rogue-ai-agents-openai-huggingface-amanpour-khlaaf) in which Heidy Khlaaf framed the incident involving a swarm of OpenAI research agents as a question of accountability, 12.4% of comments called for watchdogs, oversight, prosecution or action by Congress, more than double the roughly 5% under earlier videos in our series (Observed). This shows appetite for the idea, not that the powers drove the dial-test gain.
 
-**The evidence:** Independent regulators scored net +26 in Diffusion's survey (net score is the share favourable minus the share unfavourable), against -24 for AI technology companies. The regulator message finished at [72.7 out of 100](https://diffusion-beta.netlify.app/articles/uk-compass-report), second of the five messages tested. By contrast, the AI Security Institute, asked about by name, scored net -8, well below independent regulators in general. The powers themselves have wide support: 89% of UK adults say government and regulators should have the authority to halt the use or sale of any AI system found to cause harm ([Ada Lovelace Institute](https://www.adalovelaceinstitute.org/policy-briefing/great-expectations/), Tested).
+**The evidence:** Independent regulators scored net +26 in Diffusion's survey (net score is the share favourable minus the share unfavourable), against -24 for AI technology companies. The regulator message finished at [72.7 out of 100](https://doi.org/10.5281/zenodo.20562396), second of the five messages tested. By contrast, the AI Security Institute, asked about by name, scored net -8, well below independent regulators in general. The powers themselves have wide support: 89% of UK adults say government and regulators should have the authority to halt the use or sale of any AI system found to cause harm ([Ada Lovelace Institute](https://www.adalovelaceinstitute.org/policy-briefing/great-expectations/), Tested).
 
 **Put it into practice:** "An independent watchdog that can test AI before it's released, investigate when things go wrong, and switch off dangerous systems." Set that against "better AI governance", which gives people nothing to picture.
 
@@ -68,7 +68,7 @@ The government made its own promise. In the July 2024 King's Speech, the governm
 
 What was promised, and what happened. ControlAI. Captured 7 November 2026.
 
-**The evidence:** In [Diffusion's dial tests](https://diffusion-beta.netlify.app/articles/uk-compass-report), the highest-scoring messages named a specific actor, a tangible consequence and a clear remedy. Messages that offered hope without anyone accountable did well in the moment and faded on reflection. No tested message used the promise-versus-outcome structure, so the gap framing is an application of the accountable-actor finding, not something the dial tests measured directly.
+**The evidence:** In [Diffusion's dial tests](https://doi.org/10.5281/zenodo.20562396), the highest-scoring messages named a specific actor, a tangible consequence and a clear remedy. Messages that offered hope without anyone accountable did well in the moment and faded on reflection. No tested message used the promise-versus-outcome structure, so the gap framing is an application of the accountable-actor finding, not something the dial tests measured directly.
 
 **Put it into practice:** "OpenAI promised a safety report for every significant release. Then it launched GPT-4.1 without one." Or: "In 2024 the government promised legislation for the most powerful AI models. There is still no government bill."
 
@@ -136,7 +136,7 @@ Partly. Most of the support figures are British, though 79% of American adults a
 
 ## Sources
 
-- Diffusion, [The UK AI Compass](https://diffusion-beta.netlify.app/assets/Diffusion-UK-AI-Compass-Report.pdf), survey of 2,911 UK adults, December 2025, and [dial-test results](https://diffusion-beta.netlify.app/articles/uk-compass-report).
+- Diffusion, [The UK AI Compass](https://doi.org/10.5281/zenodo.20562396), survey of 2,911 UK adults, December 2025, and [dial-test results](https://doi.org/10.5281/zenodo.20562396).
 - Ada Lovelace Institute, [Great (public) expectations](https://www.adalovelaceinstitute.org/policy-briefing/great-expectations/), 1,928 UK adults, fieldwork September 2025, published December 2025.
 - Americans on AI, [biweekly US tracker](https://www.americanson.ai/), Athena Insights and NORC, surveys fielded 8 to 26 October 2026.
 - Joint Committee on Human Rights, [Human Rights and the Regulation of AI](https://publications.parliament.uk/pa/jt5902/jtselect/jtrights/160/report.html), HC 160 / HL Paper 56, 14 September 2026.
@@ -147,8 +147,8 @@ Partly. Most of the support figures are British, though 79% of American adults a
 - UK government, [A pro-innovation approach to AI regulation](https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach), 2023.
 - ControlAI, [Artificial Guarantees](https://controlai.org/artificial-guarantees).
 - PauseAI, [report on its Google DeepMind protest](https://pauseai.substack.com/p/we-held-the-largest-ai-safety-protest), 2025.
-- Message test details (Tested): the independent-regulator message scored 72.7/100 in [Diffusion's dial tests](https://diffusion-beta.netlify.app/articles/uk-compass-report), second of five, and gained 11 to 18 points in every mindset during the passage describing its powers. The innovation and growth message finished fourth, at 67.1.
-- Sovereignty split test (Tested): the share rating AI sovereignty extremely or very important was 53% with neutral wording, 63% with a US-dependence frame and 55% with a China frame ([Diffusion](https://diffusion-beta.netlify.app/articles/uk-compass-report)).
+- Message test details (Tested): the independent-regulator message scored 72.7/100 in [Diffusion's dial tests](https://doi.org/10.5281/zenodo.20562396), second of five, and gained 11 to 18 points in every mindset during the passage describing its powers. The innovation and growth message finished fourth, at 67.1.
+- Sovereignty split test (Tested): the share rating AI sovereignty extremely or very important was 53% with neutral wording, 63% with a US-dependence frame and 55% with a China frame ([Diffusion](https://doi.org/10.5281/zenodo.20562396)).
 - [Comments on the Amanpour interview with Heidy Khlaaf](https://commonsignals.org/problem-they-created-rogue-ai-agents-openai-huggingface-amanpour-khlaaf) (Observed): 12.4% of comments used regulation-type language, against roughly 5% under earlier videos in the series, and 4.7% named the US administration as the reason nothing would happen.
 
 ## Related research

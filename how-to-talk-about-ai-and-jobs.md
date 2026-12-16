@@ -26,7 +26,7 @@ Concern about AI and jobs by age and vote. TUC and Survation, 2025.
 
 Other surveys show the same pattern:
 
-- In [Diffusion's survey](https://diffusion-beta.netlify.app/assets/Diffusion-UK-AI-Compass-Report.pdf) of 2,911 UK adults, 74% expected AI to reduce the number of jobs available, while only 10% expected it to create them.
+- In [Diffusion's survey](https://doi.org/10.5281/zenodo.20562396) of 2,911 UK adults, 74% expected AI to reduce the number of jobs available, while only 10% expected it to create them.
 - In the US, 74% of adults say AI is making job security worse, compared with 13% who say better ([Americans on AI](https://www.americanson.ai/), October-November 2026).
 - People also have a clear view on who profits: 68% of UK adults expect AI to benefit mainly the wealthiest households and corporations, while just 10% expect it to benefit working- or middle-class families (Diffusion).
 
@@ -51,9 +51,9 @@ Automation isn't the weather; someone decides to do it, and the public already a
 
 The decision, in the company's own words. Amazon. Captured 24 November 2026.
 
-**The evidence:** In [Diffusion's forced-choice UK survey](https://diffusion-beta.netlify.app/assets/Diffusion-UK-AI-Compass-Report.pdf), 63.5% of adults chose reining in the power of billionaires over supporting business and engineers to drive growth (27.1%). Reform UK voters split 55% to 34% the same way.
+**The evidence:** In [Diffusion's forced-choice UK survey](https://doi.org/10.5281/zenodo.20562396), 63.5% of adults chose reining in the power of billionaires over supporting business and engineers to drive growth (27.1%). Reform UK voters split 55% to 34% the same way.
 
-In [Diffusion's dial tests](https://diffusion-beta.netlify.app/articles/uk-compass-report) (scored 0 to 100, with 50 as neutral), the messages that scored highest, and held up on reflection, named a specific actor, a concrete harm, and a clear remedy. The top scorer of all five (75.4) was actually a work-related copyright message: requiring consent and payment before AI companies use what people have created.
+In [Diffusion's dial tests](https://doi.org/10.5281/zenodo.20562396) (scored 0 to 100, with 50 as neutral), the messages that scored highest, and held up on reflection, named a specific actor, a concrete harm, and a clear remedy. The top scorer of all five (75.4) was actually a work-related copyright message: requiring consent and payment before AI companies use what people have created.
 
 One caution from those same dial tests: Diffusion's workers message included a line accusing global corporations of replacing British workers and sending profits overseas. At that line, scores among two of six audience groups dipped just below neutral (47.5 and 48.9).
 
@@ -101,7 +101,7 @@ Extending it to oversight of AI labs is an untested step, but a logical one: Tri
 
 ## And a don't: nostalgia for the British worker
 
-[Diffusion's UK dial-test message](https://diffusion-beta.netlify.app/articles/uk-compass-report) on AI and jobs opened with a patriotic picture of the industrial worker. Don't use that framing. While the substance of the message engaged every audience group, the opening split the room: Alarmed Populists rated the message 79.4, while Hopeful Regulators gave it 69.6.
+[Diffusion's UK dial-test message](https://doi.org/10.5281/zenodo.20562396) on AI and jobs opened with a patriotic picture of the industrial worker. Don't use that framing. While the substance of the message engaged every audience group, the opening split the room: Alarmed Populists rated the message 79.4, while Hopeful Regulators gave it 69.6.
 
 In two focus groups of service-economy professionals, five of nine participants rejected the opening outright. One employment lawyer suggested naming workers in call centres, hospitals, warehouses and classrooms instead; her advice was to keep the substance and "lose the flag." Diffusion's own recommendation is the same: keep the named actor and the remedy, and open with today's workforce.
 
@@ -160,13 +160,13 @@ Partly. The strongest support for leading with jobs is American: the US message 
 ## Sources
 
 - TUC, [worker first AI strategy and Survation poll](https://www.tuc.org.uk/node/531493), 2,605 UK adults, fieldwork July 2025, published 27 August 2025 (Tested for poll figures; Observed for the strategy as a campaign example).
-- Diffusion, [The UK AI Compass](https://diffusion-beta.netlify.app/assets/Diffusion-UK-AI-Compass-Report.pdf), survey of 2,911 UK adults, December 2025, plus [dial-test and focus-group results](https://diffusion-beta.netlify.app/articles/uk-compass-report) (Tested for survey and dial tests; focus groups are qualitative).
+- Diffusion, [The UK AI Compass](https://doi.org/10.5281/zenodo.20562396), survey of 2,911 UK adults, December 2025, plus [dial-test and focus-group results](https://doi.org/10.5281/zenodo.20562396) (Tested for survey and dial tests; focus groups are qualitative).
 - Americans on AI, [biweekly US tracker](https://www.americanson.ai/), Athena Insights and NORC, surveys fielded 22 October to 8 November 2026 (Tested).
 - Philip Trippenbach, Jai Bhambra, Isabella Scala and Rowan Emslie, [From catastrophic to concrete](https://arxiv.org/abs/2511.06525), preprint, November 2025. Message test with 1,063 US adults, fielded 20 to 21 October 2025 (Tested); focus-group finding is qualitative.
 - Markus Ostarek, Cathy Rogers, Ben Kenward and Sam Nadel (Social Change Lab), [Which AI harms and risks will mobilise the public to act?](https://www.socialchangelab.org/research/which-ai-harms-and-risks.html), randomised trial with 3,467 UK adults, 2026 (Tested).
 - Amazon, [message from CEO Andy Jassy on generative AI](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-on-generative-ai), 17 June 2025.
 - PauseAI, [AI is not just coming for your job](https://pauseai.info/ai-not-just-coming-for-your-job), May 2026 (Observed).
-- Message test details (Tested): In [Diffusion's dial tests](https://diffusion-beta.netlify.app/articles/uk-compass-report), the copyright message scored 75.4 out of 100 (highest of five) and the workers message scored 72.2. Alarmed Populists rated the workers message 79.4; Hopeful Regulators rated it 69.6.
+- Message test details (Tested): In [Diffusion's dial tests](https://doi.org/10.5281/zenodo.20562396), the copyright message scored 75.4 out of 100 (highest of five) and the workers message scored 72.2. Alarmed Populists rated the workers message 79.4; Hopeful Regulators rated it 69.6.
 
 ## Related research
 

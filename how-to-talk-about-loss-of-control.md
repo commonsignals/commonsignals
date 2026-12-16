@@ -56,7 +56,7 @@ Never issue a warning without giving people an immediate step to take. Without a
 
 **The case study:** The UK currently has no statutory AI regulator. The [AI Security Institute](https://www.aisi.gov.uk) lacks the legal power to test models before they are released. In September 2026, the Joint Committee on Human Rights [recommended](https://ppc.land/uk-government-faces-2-month-deadline-to-answer-mps-and-peers-on-ai-law/) giving the Institute legal powers, including pre-release testing, and creating a regulator able to recall unsafe systems.
 
-**The evidence:** Messages calling for an independent regulator with the power to inspect, audit, and shut down dangerous systems [scored 72.7/100](https://diffusion-beta.netlify.app/articles/uk-compass-report), ranking second overall.
+**The evidence:** Messages calling for an independent regulator with the power to inspect, audit, and shut down dangerous systems [scored 72.7/100](https://doi.org/10.5281/zenodo.20562396), ranking second overall.
 
 **Put it into practice:** Give your audience a specific decision-maker to target: the UK government, whose formal reply to the committee is due in November 2026. "The government must create a regulator with the legal power to recall unsafe systems."
 
@@ -113,13 +113,13 @@ The controlled message tests are the stronger support for this point, and they s
 ## Sources
 
 - Americans on AI, [biweekly US tracker](https://www.americanson.ai/), Athena Insights and NORC, June to October 2026.
-- Diffusion, [The UK AI Compass](https://diffusion-beta.netlify.app/assets/Diffusion-UK-AI-Compass-Report.pdf), survey of 2,911 UK adults, December 2025.
+- Diffusion, [The UK AI Compass](https://doi.org/10.5281/zenodo.20562396), survey of 2,911 UK adults, December 2025.
 - Reuters, [report on OpenAI's agents and the Hugging Face breach](https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24/), 24 July 2026.
 - Dario Amodei, [The urgency of interpretability](https://www.darioamodei.com/post/the-urgency-of-interpretability), April 2025.
 - PPC Land, [report on the Joint Committee on Human Rights' AI recommendations](https://ppc.land/uk-government-faces-2-month-deadline-to-answer-mps-and-peers-on-ai-law/), 3 October 2026.
 - Trippenbach and colleagues, [US message trial](https://arxiv.org/abs/2511.06525), 1,063 adults.
 - Social Change Lab, [Which AI harms and risks](https://www.socialchangelab.org/research/which-ai-harms-and-risks.html), 3,467 UK adults.
-- Message test details (Tested): the independent-regulator message scored 72.7/100 in [national dial tests](https://diffusion-beta.netlify.app/articles/uk-compass-report), ranking second overall.
+- Message test details (Tested): the independent-regulator message scored 72.7/100 in [national dial tests](https://doi.org/10.5281/zenodo.20562396), ranking second overall.
 - [Public forum tracking of the OpenAI breach story](https://commonsignals.org/openai-and-shut-metr-hugging-face) (Observed): acceptance rose from 51% to 69% after independent verification, and dismissals as a "marketing stunt" dropped.
 - [Online replies to Jacob Coxon's resignation](https://commonsignals.org/coxon-resignation-x-analysis) (Observed): 43% agreeing, 40% disagreeing.
 
